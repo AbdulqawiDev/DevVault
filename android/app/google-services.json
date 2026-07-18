@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "984983119736",
+    "project_id": "devvault-abdulqawi",
+    "storage_bucket": "devvault-abdulqawi.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:984983119736:android:09cbe726f5f33864df4a8d",
+        "android_client_info": {
+          "package_name": "com.example.devvault"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBmqDxmQt4Gj5iLJtfq3o0l3tmKM9PtuXw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
