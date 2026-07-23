@@ -1,31 +1,32 @@
 # DevVault 🚀
 
-DevVault is a Flutter mobile application designed to help developers manage and showcase their software projects.
+DevVault is a Flutter mobile application for managing and showcasing developer projects.
 
-## 📱 About The Project
-
-DevVault allows developers to create, organize, and display their projects in a professional way.
-
-The application provides a clean interface with authentication, profile management, and project management features.
-
-## ✨ Features
+## Features
 
 - User Authentication
-- User Profile Management
+- Profile Management
 - Add and Manage Projects
-- Edit and Delete Projects
 - Search Projects
 - Favorite Projects
-- Cloud Database Integration
-- Responsive User Interface
+- Supabase Database Integration
 
-## 🛠 Technologies
+## Technologies
 
 - Flutter
 - Dart
 - Firebase Authentication
 - Supabase
 - PostgreSQL
-- Provider State Management
+- Provider
 
-## 📂 Project Structure
+## About The Project
+
+DevVault helps developers organize and display their software projects in one place.
+
+## Developer
+
+Abdulqawi Mohammed
+
+GitHub:
+https://github.com/AbdulqawiDev
